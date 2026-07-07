@@ -1,0 +1,27 @@
+# ── Secrets / credentials ────────────────────────────
+.env
+*_session.json
+
+# ── Browser state (login cookies live here) ──────────
+.playwright_data/
+cdp_tabs.json
+
+# ── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── Runtime state / logs ─────────────────────────────
+*.log
+database/*.db
+selector_result.txt
+
+# ── Your own captures & reports (keep private) ───────
+# The demo indicator under screenshots/DemoIndicator/ IS committed as an
+# example; everything else you capture stays local.
+screenshots/*/
+!screenshots/DemoIndicator/
+diffs/
+reports/*/

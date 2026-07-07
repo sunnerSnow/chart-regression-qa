@@ -1,0 +1,13 @@
+{
+  "_comment": "Sample config for one indicator. Copy this folder pattern for your own. When capturing, {stock} in the URL templates is replaced by each stock code.",
+  "stocks": ["DEMO"],
+  "wait_selector": ".chart",
+  "wait_delay_ms": 3000,
+  "local_url_template": "http://localhost:3000/chart?symbol={stock}",
+  "prod_url_template": "https://staging.example.com/chart?symbol={stock}",
+
+  "_mask_regions_comment": "Rectangles blanked on BOTH images before diffing, to neutralise a known-different area such as an X-axis whose date range differs between environments. x/y/w/h are fractions of image size (0.0-1.0). The demo pair has different year labels in the bottom band; this mask removes that noise so only the real data difference remains.",
+  "mask_regions": [
+    { "x": 0.0, "y": 0.83, "w": 1.0, "h": 0.17 }
+  ]
+}
